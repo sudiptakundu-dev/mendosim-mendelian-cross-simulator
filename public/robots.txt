@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sudiptakundu-dev.github.io/mendosim-mendelian-cross-simulator/sitemap.xml
